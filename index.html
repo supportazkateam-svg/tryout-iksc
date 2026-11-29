@@ -41,7 +41,7 @@ input[readonly]{opacity:.7}.ck{display:flex;gap:10px;font-weight:500}.ck input{w
 body.is-expired{overflow:hidden!important;height:100vh;pointer-events:none;user-select:none!important;-webkit-user-select:none!important}
 body.is-expired #v-expired{pointer-events:auto}
 body.is-expired > *:not(#v-expired){display:none!important}
-</style></head><body class="is-expired">
+</style></head><body>
 <!-- EXPIRED: overlay dibuat via JS, lihat script -->
 <section id="v-login"><main class="wrap"><div class="card"><div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6l8-3z"/><path d="m8.5 12 2.4 2.4 4.6-4.9"/></svg><div><h1>Tryout Spesial IKSC 2026</h1><p class="mu">Level Benjamin (Kelas 5–6 SD) · 30 soal · 120 menit</p></div></div>
 <form id="f"><label>Nama Lengkap<input id="nm" maxlength="60" autocomplete="off"></label><label>Asal Sekolah<input id="sk" maxlength="80" autocomplete="off"></label>
@@ -57,7 +57,7 @@ body.is-expired > *:not(#v-expired){display:none!important}
 <div id="cf" class="ovl" hidden><div class="card"><h2>Selesaikan ujian?</h2><p id="cm"></p><div class="ft"><button class="btn g" id="cn">Kembali</button><button class="btn" id="cy">Ya, selesaikan</button></div></div></div>
 <script>
 /* EXPIRED: Ubah ke false untuk mengaktifkan kembali website */
-const EXPIRED = true;
+const EXPIRED = false;
 
 if (EXPIRED) {
   const ovl = document.createElement('section');
